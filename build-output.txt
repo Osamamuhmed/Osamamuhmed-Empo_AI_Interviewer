@@ -1,0 +1,39 @@
+ ΓÜá Linting is disabled.
+   Γû▓ Next.js 15.0.4
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+Failed to compile.
+
+./app/job-seeker/Call-Interview/[job_id]/completed/page.jsx
+Error:   x Expression expected
+    ,-[C:\Users\alieb\empo\app\job-seeker\Call-Interview\[job_id]\completed\page.jsx:26:1]
+ 23 |         </div>
+ 24 |     );
+ 25 | }
+ 26 |                                     </div>
+    :                                      ^
+ 27 |                                 </div>
+ 28 |                                 <div className="ml-3">
+ 28 |                                     <p className="text-sm font-medium text-gray-900">Notification</p>
+    `----
+  x Unexpected token `/`. Expected jsx identifier
+    ,-[C:\Users\alieb\empo\app\job-seeker\Call-Interview\[job_id]\completed\page.jsx:27:1]
+ 24 |     );
+ 25 | }
+ 26 |                                     </div>
+ 27 |                                 </div>
+    :                                  ^
+ 28 |                                 <div className="ml-3">
+ 29 |                                     <p className="text-sm font-medium text-gray-900">Notification</p>
+ 29 |                                     <p className="text-sm text-gray-600">You'll receive an email with results</p>
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/job-seeker/Call-Interview/[job_id]/completed/page.jsx
+
+
+> Build failed because of webpack errors
